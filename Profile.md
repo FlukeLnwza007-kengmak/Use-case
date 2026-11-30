@@ -1,3 +1,27 @@
-Full name & Nickname
-- Panupong Oatsawaphum
-- Fluke
+# <ชื่อ-นามสกุล>
+
+![รูปโปรไฟล์](imgs/<ชื่อไฟล์รูป>.webp)
+
+
+---
+
+## ข้อมูลทั่วไป
+
+| หัวข้อ | รายละเอียด |
+| :--- | :--- |
+| ชื่อเล่น | ฟลุ๊ค |
+| อายุ | 22 ปี |
+| การศึกษา | วิทยาการคอมพิวเตอร์ ชั้นปีที่ 4 |
+
+
+---
+
+## ช่องทางติดต่อ
+
+- อีเมล: flukepanupong4@gmail.com
+- GitHub: [Fluke_bangsamak_gang  ](https://github.com/FlukeLnwza007-kengmak)
+
+
+---
+
+[กลับหน้าหลัก](README.md)
