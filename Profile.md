@@ -1,4 +1,4 @@
-# <ชื่อ-นามสกุล>
+# Panupong Oatsawaphum
 
 ![รูปโปรไฟล์](imgs/intern.jpg)
 
