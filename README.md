@@ -8,8 +8,8 @@
 
 | ลำดับ | งาน | ลิงก์ |
 | :---: | :--- | :--- |
-| 1 | GitHub Page | [Profile](https://FlukeLnwza007-kengmak.github.io/Profile) |
-| 2 | Int'l Computer Security Day | [Use Cases](https://FlukeLnwza007-kengmak.github.io/UseCases) |
+| 1 | GitHub Page | [Profile](https://flukelnwza007-kengmak.github.io/Use-case/Profile) |
+| 2 | Int'l Computer Security Day | [Use Cases](https://flukelnwza007-kengmak.github.io/Use-case/UseCases) |
 
 ---
 
@@ -17,7 +17,7 @@
 
 สร้างหน้าโปรไฟล์ของตัวเองด้วยไฟล์ Markdown และใช้ GitHub Pages ในการ deploy เว็บไซต์
 
-**ลิงก์ส่งงาน:** [Profile](https://FlukeLnwza007-kengmak.github.io/Profile)
+**ลิงก์ส่งงาน:** [Profile](https://flukelnwza007-kengmak.github.io/Use-case/Profile)
 
 ---
 
@@ -25,4 +25,4 @@
 
 อธิบายคำศัพท์ที่เลือกจาก CompTIA 1 คำ โดยหัวข้อของฉันคือ **Use Cases**
 
-**ลิงก์ส่งงาน:** [Use Cases](https://FlukeLnwza007-kengmak.github.io/UseCases)
+**ลิงก์ส่งงาน:** [Use Cases](https://flukelnwza007-kengmak.github.io/Use-case/UseCases)
